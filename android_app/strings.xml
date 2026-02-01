@@ -1,0 +1,5 @@
+<resources>
+    <string name="app_name">Security Monitor</string>
+    <string name="camera_permission_required">Camera permission is required for security monitoring</string>
+    <string name="monitoring_active">Security Monitoring Active</string>
+</resources>
